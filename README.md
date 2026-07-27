@@ -185,5 +185,3 @@ This project implements core privacy engineering best practices:
 
 ---
 
-## 📄 License
-This project is open-source and available under the MIT License. Built for educational and architectural demonstration purposes.

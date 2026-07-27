@@ -10,6 +10,9 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 30
     REFRESH_TOKEN_EXPIRE_DAYS: int = 7
     CORS_ORIGINS: Union[List[str], str] = ["http://localhost:3000"]
+    # 'dev' skips Secure flag on cookies so local HTTP testing works.
+    # Set to 'prod' in production where HTTPS is enforced.
+    ENVIRONMENT: str = "dev"
 
     @field_validator("CORS_ORIGINS", mode="before")
     @classmethod
